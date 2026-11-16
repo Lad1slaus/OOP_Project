@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Доп1/Доп1.csproj" Id="9a21e696-b8f1-4485-bb1e-c288d41fd27b" />
+  <Project Path="Доп2.1/Доп1в2.csproj" Id="b2cdfdca-dafb-4a04-952a-51201d77dc9d" />
+  <Project Path="Доп2/Доп2.csproj" Id="c58fb7c6-5a6a-4e63-8422-a2f2ffd83685" />
+  <Project Path="доп2в2/доп2в2.csproj" Id="d468920e-f88e-4836-be49-15fc9cd1966c" />
+  <Project Path="Доп3/Доп3.csproj" Id="cd1ca0b2-3dae-4107-bbf3-dd51e1b78753" />
+  <Project Path="доп3в2/доп3в2.csproj" Id="66317828-6e47-451c-8a3e-08fa0b229b80" />
+  <Project Path="Лаб1осн/Лаб1осн.csproj" />
+  <Project Path="лаб2осн/лаб2осн.csproj" Id="d022fe19-6b3f-4261-9342-9b0c1f7e2932" />
+</Solution>

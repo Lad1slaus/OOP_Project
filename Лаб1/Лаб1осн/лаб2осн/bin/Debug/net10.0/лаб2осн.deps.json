@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "лаб2осн/1.0.0": {
+        "runtime": {
+          "лаб2осн.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "лаб2осн/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

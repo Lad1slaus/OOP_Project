@@ -1,0 +1,15 @@
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\bin\Debug\net10.0\лб4.exe
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\bin\Debug\net10.0\лб4.deps.json
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\bin\Debug\net10.0\лб4.runtimeconfig.json
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\bin\Debug\net10.0\лб4.dll
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\bin\Debug\net10.0\лб4.pdb
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.AssemblyInfoInputs.cache
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.AssemblyInfo.cs
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.csproj.CoreCompileInputs.cache
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.dll
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\refint\лб4.dll
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.pdb
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.genruntimeconfig.cache
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\ref\лб4.dll
+D:\Файлы Учеба\ЛабOOП\Лаб2\лб3\лб4\obj\Debug\net10.0\лб4.csproj.Up2Date

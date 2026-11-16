@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0424\u0430\u0439\u043B\u044B \u0423\u0447\u0435\u0431\u0430\\\u041B\u0430\u0431OO\u041F\\\u041B\u0430\u04316\\\u041B\u04316\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58FA3BE5-60E8-FB3C-8E78-9BB74E9C11F0}|\u041B\u04316\\\u041B\u04316.csproj|d:\\\u0444\u0430\u0439\u043B\u044B \u0443\u0447\u0435\u0431\u0430\\\u043B\u0430\u0431oo\u043F\\\u043B\u0430\u04316\\\u043B\u04316\\\u043B\u04316\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58FA3BE5-60E8-FB3C-8E78-9BB74E9C11F0}|\u041B\u04316\\\u041B\u04316.csproj|solutionrelative:\u043B\u04316\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B \u0423\u0447\u0435\u0431\u0430\\\u041B\u0430\u0431OO\u041F\\\u041B\u0430\u04316\\\u041B\u04316\\\u041B\u04316\\Program.cs",
+              "RelativeDocumentMoniker": "\u041B\u04316\\Program.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B \u0423\u0447\u0435\u0431\u0430\\\u041B\u0430\u0431OO\u041F\\\u041B\u0430\u04316\\\u041B\u04316\\\u041B\u04316\\Program.cs",
+              "RelativeToolTip": "\u041B\u04316\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T11:41:54.532Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\bin\Debug\net10.0\OlegSosi.exe
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\bin\Debug\net10.0\OlegSosi.deps.json
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\bin\Debug\net10.0\OlegSosi.runtimeconfig.json
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\bin\Debug\net10.0\OlegSosi.dll
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\bin\Debug\net10.0\OlegSosi.pdb
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.GeneratedMSBuildEditorConfig.editorconfig
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.AssemblyInfoInputs.cache
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.AssemblyInfo.cs
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.csproj.CoreCompileInputs.cache
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.dll
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\refint\OlegSosi.dll
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.pdb
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.genruntimeconfig.cache
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\ref\OlegSosi.dll
+D:\Файлы Учеба\ЛабOOП\Лаб8\Олегсоси\OlegSosi\OlegSosi\obj\Debug\net10.0\OlegSosi.csproj.Up2Date

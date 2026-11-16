@@ -1,0 +1,15 @@
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\bin\Debug\net10.0\Лаб14.exe
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\bin\Debug\net10.0\Лаб14.deps.json
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\bin\Debug\net10.0\Лаб14.runtimeconfig.json
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\bin\Debug\net10.0\Лаб14.dll
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\bin\Debug\net10.0\Лаб14.pdb
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.GeneratedMSBuildEditorConfig.editorconfig
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.AssemblyInfoInputs.cache
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.AssemblyInfo.cs
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.csproj.CoreCompileInputs.cache
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.dll
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\refint\Лаб14.dll
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.pdb
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.genruntimeconfig.cache
+d:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\ref\Лаб14.dll
+D:\Файлы Учеба\ЛабOOП\Лаб10\Лаб14\Лаб14\obj\Debug\net10.0\Лаб14.csproj.Up2Date
