@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="diagram-1" name="Спортивный клуб · Диаграмма классов">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1370" pageHeight="580">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Member" value="Member" style="swimlane;horizontal=1;startSize=30;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;rounded=0;resizeParent=1;collapsible=1;fontStyle=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="55" y="80" width="400" height="118" />
+        </mxCell>
+        <mxCell id="Member-attributes" value="+ Name: string&lt;br&gt;+ Subscription: Subscription" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Member" connectable="0">
+          <mxGeometry as="geometry" x="0" y="30" width="400" height="44" />
+        </mxCell>
+        <mxCell id="Member-separator" value="" style="strokeColor=none;fillColor=#000000;" vertex="1" parent="Member" connectable="0">
+          <mxGeometry as="geometry" x="0" y="74" width="400" height="1" />
+        </mxCell>
+        <mxCell id="Member-operations" value="+ Enroll(schedule: Schedule, workout: Workout, now: DateTime)&lt;br&gt;+ ExtendSubscription(days: int)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Member" connectable="0">
+          <mxGeometry as="geometry" x="0" y="74" width="400" height="44" />
+        </mxCell>
+        <mxCell id="Schedule" value="Schedule" style="swimlane;horizontal=1;startSize=30;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;rounded=0;resizeParent=1;collapsible=1;fontStyle=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="705" y="80" width="390" height="118" />
+        </mxCell>
+        <mxCell id="Schedule-attributes" value="− _workouts: List&amp;lt;Workout&amp;gt;&lt;br&gt;+ Workouts: IReadOnlyList&amp;lt;Workout&amp;gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Schedule" connectable="0">
+          <mxGeometry as="geometry" x="0" y="30" width="390" height="44" />
+        </mxCell>
+        <mxCell id="Schedule-separator" value="" style="strokeColor=none;fillColor=#000000;" vertex="1" parent="Schedule" connectable="0">
+          <mxGeometry as="geometry" x="0" y="74" width="390" height="1" />
+        </mxCell>
+        <mxCell id="Schedule-operations" value="+ Add(workout: Workout)&lt;br&gt;~ Enroll(member: Member, workout: Workout, now: DateTime)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Schedule" connectable="0">
+          <mxGeometry as="geometry" x="0" y="74" width="390" height="44" />
+        </mxCell>
+        <mxCell id="Subscription" value="Subscription" style="swimlane;horizontal=1;startSize=30;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;rounded=0;resizeParent=1;collapsible=1;fontStyle=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="55" y="330" width="300" height="118" />
+        </mxCell>
+        <mxCell id="Subscription-attributes" value="+ ValidFrom: DateOnly&lt;br&gt;+ ValidUntil: DateOnly" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Subscription" connectable="0">
+          <mxGeometry as="geometry" x="0" y="30" width="300" height="44" />
+        </mxCell>
+        <mxCell id="Subscription-separator" value="" style="strokeColor=none;fillColor=#000000;" vertex="1" parent="Subscription" connectable="0">
+          <mxGeometry as="geometry" x="0" y="74" width="300" height="1" />
+        </mxCell>
+        <mxCell id="Subscription-operations" value="+ IsActiveOn(date: DateOnly): bool&lt;br&gt;+ Extend(days: int)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Subscription" connectable="0">
+          <mxGeometry as="geometry" x="0" y="74" width="300" height="44" />
+        </mxCell>
+        <mxCell id="Workout" value="Workout" style="swimlane;horizontal=1;startSize=30;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;rounded=0;resizeParent=1;collapsible=1;fontStyle=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="560" y="315" width="340" height="169" />
+        </mxCell>
+        <mxCell id="Workout-attributes" value="+ Title: string&lt;br&gt;+ StartsAt: DateTime&lt;br&gt;+ Capacity: int&lt;br&gt;+ Trainer: Trainer&lt;br&gt;− _participants: List&amp;lt;Member&amp;gt;&lt;br&gt;+ Participants: IReadOnlyList&amp;lt;Member&amp;gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Workout" connectable="0">
+          <mxGeometry as="geometry" x="0" y="30" width="340" height="112" />
+        </mxCell>
+        <mxCell id="Workout-separator" value="" style="strokeColor=none;fillColor=#000000;" vertex="1" parent="Workout" connectable="0">
+          <mxGeometry as="geometry" x="0" y="142" width="340" height="1" />
+        </mxCell>
+        <mxCell id="Workout-operations" value="~ Reserve(member: Member)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Workout" connectable="0">
+          <mxGeometry as="geometry" x="0" y="142" width="340" height="27" />
+        </mxCell>
+        <mxCell id="Trainer" value="Trainer" style="swimlane;horizontal=1;startSize=30;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;rounded=0;resizeParent=1;collapsible=1;fontStyle=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="990" y="335" width="345" height="84" />
+        </mxCell>
+        <mxCell id="Trainer-attributes" value="+ Name: string" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Trainer" connectable="0">
+          <mxGeometry as="geometry" x="0" y="30" width="345" height="27" />
+        </mxCell>
+        <mxCell id="Trainer-separator" value="" style="strokeColor=none;fillColor=#000000;" vertex="1" parent="Trainer" connectable="0">
+          <mxGeometry as="geometry" x="0" y="57" width="345" height="1" />
+        </mxCell>
+        <mxCell id="Trainer-operations" value="+ NotifyEnrollment(member: Member, workout: Workout)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=hidden;spacingLeft=9;fontFamily=Arial;fontSize=12;fontColor=#000000;" vertex="1" parent="Trainer" connectable="0">
+          <mxGeometry as="geometry" x="0" y="57" width="345" height="27" />
+        </mxCell>
+        <mxCell id="x2" value="записывается через" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;jumpStyle=arc;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=classic;dashed=1;endFill=1;" edge="1" parent="1" source="Member" target="Schedule">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="x3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;jumpStyle=arc;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.35;exitY=1;entryX=0.43;entryY=0;endArrow=none;" edge="1" parent="1" source="Member" target="Subscription">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="x4" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x3" connectable="0">
+          <mxGeometry as="geometry" x="-0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x5" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x3" connectable="0">
+          <mxGeometry as="geometry" x="0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6" value="содержит" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;jumpStyle=arc;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.23;exitY=1;entryX=0.69;entryY=0;startArrow=diamond;startFill=0;endArrow=none;" edge="1" parent="1" source="Schedule" target="Workout">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="x7" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x6" connectable="0">
+          <mxGeometry as="geometry" x="-0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x8" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x6" connectable="0">
+          <mxGeometry as="geometry" x="0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x9" value="запись" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;jumpStyle=arc;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=1;entryX=0;entryY=0.25;endArrow=none;" edge="1" parent="1" source="Member" target="Workout">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="395" y="275" />
+              <mxPoint x="490" y="275" />
+              <mxPoint x="490" y="357" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x10" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x9" connectable="0">
+          <mxGeometry as="geometry" x="-0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x11" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x9" connectable="0">
+          <mxGeometry as="geometry" x="0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;jumpStyle=arc;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.29;entryX=0;entryY=0.4;endArrow=none;" edge="1" parent="1" source="Workout" target="Trainer">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="x13" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x12" connectable="0">
+          <mxGeometry as="geometry" x="-0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x14" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" parent="x12" connectable="0">
+          <mxGeometry as="geometry" x="0.7" y="10" relative="1">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="diagram-2" name="Запись на тренировку · Диаграмма последовательности">
+    <mxGraphModel dx="1100" dy="700" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="536">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="actor0" value="Клиент" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="5" y="16" width="200" height="34" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" style="strokeColor=#000000;dashed=1;dashPattern=3 4;endArrow=none;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="105" y="65" />
+            <mxPoint as="targetPoint" x="105" y="498" />
+            <mxPoint as="offset" x="0" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor1" value="Расписание" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="250" y="16" width="200" height="34" />
+        </mxCell>
+        <mxCell id="lifeline1" value="" style="strokeColor=#000000;dashed=1;dashPattern=3 4;endArrow=none;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="350" y="65" />
+            <mxPoint as="targetPoint" x="350" y="498" />
+            <mxPoint as="offset" x="0" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor2" value="Абонемент" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="475" y="16" width="200" height="34" />
+        </mxCell>
+        <mxCell id="lifeline2" value="" style="strokeColor=#000000;dashed=1;dashPattern=3 4;endArrow=none;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="575" y="65" />
+            <mxPoint as="targetPoint" x="575" y="498" />
+            <mxPoint as="offset" x="0" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor3" value="Тренировка" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="710" y="16" width="200" height="34" />
+        </mxCell>
+        <mxCell id="lifeline3" value="" style="strokeColor=#000000;dashed=1;dashPattern=3 4;endArrow=none;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="810" y="65" />
+            <mxPoint as="targetPoint" x="810" y="498" />
+            <mxPoint as="offset" x="0" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor4" value="Тренер" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="970" y="16" width="200" height="34" />
+        </mxCell>
+        <mxCell id="lifeline4" value="" style="strokeColor=#000000;dashed=1;dashPattern=3 4;endArrow=none;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1070" y="65" />
+            <mxPoint as="targetPoint" x="1070" y="498" />
+            <mxPoint as="offset" x="0" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="activation0a" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="93" y="100" width="24" height="29" />
+        </mxCell>
+        <mxCell id="activation0b" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="338" y="100" width="24" height="29" />
+        </mxCell>
+        <mxCell id="call0" value="Enroll(клиент, тренировка, время)" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="117" y="100" />
+            <mxPoint as="targetPoint" x="338" y="100" />
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="activation1a" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="338" y="174" width="24" height="29" />
+        </mxCell>
+        <mxCell id="activation1b" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="563" y="174" width="24" height="29" />
+        </mxCell>
+        <mxCell id="call1" value="IsActiveOn(дата тренировки)" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="362" y="174" />
+            <mxPoint as="targetPoint" x="563" y="174" />
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reply1" value="абонемент действует" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=none;dashed=1;dashPattern=8 6;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="563" y="203" />
+            <mxPoint as="targetPoint" x="362" y="203" />
+            <mxPoint as="offset" x="0" y="-13" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="activation2a" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="338" y="251" width="24" height="29" />
+        </mxCell>
+        <mxCell id="activation2b" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="798" y="251" width="24" height="29" />
+        </mxCell>
+        <mxCell id="call2" value="Reserve(клиент)" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="362" y="251" />
+            <mxPoint as="targetPoint" x="798" y="251" />
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reply2" value="участник добавлен" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=none;dashed=1;dashPattern=8 6;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="798" y="280" />
+            <mxPoint as="targetPoint" x="362" y="280" />
+            <mxPoint as="offset" x="0" y="-13" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="activation3a" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="338" y="328" width="24" height="29" />
+        </mxCell>
+        <mxCell id="activation3b" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1058" y="328" width="24" height="29" />
+        </mxCell>
+        <mxCell id="call3" value="NotifyEnrollment(клиент, тренировка)" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="362" y="328" />
+            <mxPoint as="targetPoint" x="1058" y="328" />
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reply3" value="тренер уведомлён" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=none;dashed=1;dashPattern=8 6;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1058" y="357" />
+            <mxPoint as="targetPoint" x="362" y="357" />
+            <mxPoint as="offset" x="0" y="-13" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="activation4a" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="338" y="422" width="24" height="29" />
+        </mxCell>
+        <mxCell id="activation4b" value="" style="rounded=1;arcSize=18;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="93" y="422" width="24" height="29" />
+        </mxCell>
+        <mxCell id="call4" value="запись завершена" style="html=1;strokeColor=#000000;fontColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="338" y="422" />
+            <mxPoint as="targetPoint" x="117" y="422" />
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
